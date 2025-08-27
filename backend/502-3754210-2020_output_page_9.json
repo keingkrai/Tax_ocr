@@ -1,0 +1,51 @@
+{
+  "title": "หนังสือรับรองการชำระเบี้ยประกันภัย",
+  "invoice_type": "Unknown",
+  "seller": "บริษัท กรุงไทย-เอกซ่า ประกันชีวิต จำกัด (มหาชน)",
+  "seller_address": {
+    "number": "9",
+    "street": "อาคาร จี ทาวเวอร์ แกรนด์ รามา 9 ชั้น 1, 20-27",
+    "subdistrict": "แขวงห้วยขวาง",
+    "district": "เขตห้วยขวาง",
+    "province": "กรุงเทพมหานคร",
+    "postal_code": "10310"
+  },
+  "buyer": "นางวงษ์ปัญญา นวนแก้ว",
+  "buyer_address": {
+    "number": "194/181",
+    "street": "ม.6 ถ.ศรีจันทร์",
+    "subdistrict": "ต.ในเมือง",
+    "district": "อ.เมือง",
+    "province": null,
+    "postal_code": null
+  },
+  "tax_id": "0107555000376",
+  "date": {
+    "day": "2",
+    "month": "มิถุนายน",
+    "year": "2563"
+  },
+  "invoice_no": "0013185862",
+  "items": [
+    {
+      "name": "เบี้ยประกันภัย",
+      "quantity": null,
+      "unit_price": null,
+      "total_price": "11,098.50",
+      "sub_category": "ไม่ทราบหมวดหมู่"
+    }
+  ],
+  "subtotal": "11,098.50",
+  "vat": null,
+  "total": "11,098.50",
+  "amount_text": null,
+  "warranty_period": "10",
+  "category": "ไม่ลดหย่อน",
+  "verified_seller_name": {
+    "matched": true,
+    "seller_from_receipt": "บริษัท กรุงไทย-เอกซ่า ประกันชีวิต จำกัด (มหาชน)",
+    "seller_from_tax_id": "บริษัท กรุงไทย-แอกซ่า ประกันชีวิต จำกัด (มหาชน)"
+  },
+  "deduction_status": "ไม่สามารถลดหย่อนได้",
+  "reason": "ไม่สามารถลดหย่อนได้ เพราะ: ปีภาษีไม่ตรง (ต้องเป็น 2567)"
+}
